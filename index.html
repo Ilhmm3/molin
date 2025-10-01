@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Untuk Molin, Pacarku Tersayang 💖</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffb6c1, #87cefa);
+      color: #3a3a3a;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      text-align: center;
+      overflow-x: hidden;
+      position: relative;
+    }
+    h1 {
+      font-size: 2.8rem;
+      margin-bottom: 0.2em;
+      color: #d81e5b;
+      text-shadow: 1px 1px 3px #fff;
+      z-index: 10;
+      position: relative;
+    }
+    h2 {
+      font-weight: 400;
+      margin-top: 0;
+      margin-bottom: 1em;
+      color: #0d47a1;
+      position: relative;
+      z-index: 10;
+    }
+    p {
+      max-width: 400px;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      margin-bottom: 1.2em;
+      color: #222;
+      background: rgba(255 255 255 / 0.7);
+      padding: 15px 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      position: relative;
+      z-index: 10;
+    }
+    button {
+      background-color: #d81e5b;
+      border: none;
+      color: white;
+      padding: 15px 30px;
+      font-size: 1.2rem;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 5px 10px rgba(216, 30, 91, 0.6);
+      transition: background-color 0.3s ease;
+      margin-bottom: 1.5em;
+      position: relative;
+      z-index: 10;
+    }
+    button:hover {
+      background-color: #a3153f;
+    }
+    footer {
+      margin-top: auto;
+      font-size: 0.9rem;
+      color: #555;
+      padding: 10px 0;
+      position: relative;
+      z-index: 10;
+    }
+    .message-box {
+      max-width: 400px;
+      margin: 0 auto 1.5em;
+      font-size: 1.1rem;
+      color: #0d47a1;
+      font-weight: 600;
+      min-height: 60px;
+      position: relative;
+      z-index: 10;
+    }
+    iframe#ytplayer {
+      display: none;
+    }
+
+    /* Bunga jatuh */
+    .flower {
+      position: fixed;
+      top: -50px;
+      font-size: 24px;
+      user-select: none;
+      pointer-events: none;
+      animation-name: fall;
+      animation-timing-function: linear;
+      animation-iteration-count: infinite;
+      z-index: 5;
+    }
+    @keyframes fall {
+      0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+      }
+    }
+
+    /* Boneka muncul */
+    .teddy {
+      position: fixed;
+      font-size: 40px;
+      user-select: none;
+      pointer-events: none;
+      animation: teddyFade 3s forwards;
+      z-index: 20;
+    }
+    @keyframes teddyFade {
+      0% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+      100% {
+        opacity: 0;
+        transform: scale(1.5) translateY(-50px);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>Hey Molin! 💖</h1>
+  <h2>Pacarku yang cantik dan keren</h2>
+
+  <p>
+    Kamu tuh cantik dan cocok buat jadi seleb, gausah dengerin kata orang, atau kamu liat diri kamu kayak jelek. Inget yang bisa nilai kita itu bukan diri sendiri, kita dinilai dari orang lain, liat aja kita ngerjain tugas buat dinilai kan, bukan buat kita nilai. Jadi kamu harus punya mimpi mau jadi apa buat kedepannya gampang. Love you sekebon manis! 🌸
+  </p>
+
+  <p>
+    Semester 7 udah di depan mata, skripsian? Santuy aja, Molin! Ingat, skripsi itu kayak nge-date sama dosen, kadang bikin deg-degan, tapi kalau sabar dan rajin, pasti happy ending. Jangan lupa istirahat, jangan lupa makan, dan jangan lupa aku selalu dukung kamu! 💪📚
+  </p>
+
+  <button id="loveBtn">Klik aku, Molin! 💕</button>
+  <div class="message-box" id="messageBox"></div>
+
+  <p>
+    Anniversary kita sebentar lagi, November 13, 6 tahun bareng kamu tuh rasanya kayak nonton drama romantis yang gak pernah bosen aku ulangin. Kamu yang terbaik buat aku, dan aku pengen terus nemenin kamu sampai tua nanti. 🎉🎂
+  </p>
+
+  <footer>
+    <div>🎂 Molin, 21 tahun, lahir 12 Desember</div>
+    <div>📚 Universitas Nasional, Semester 7</div>
+  </footer>
+
+  <!-- Musik via YouTube embed (autoplay muted, user bisa unmute) -->
+  <iframe id="ytplayer" type="text/html" width="0" height="0"
+    src="https://www.youtube.com/embed/y8w6zDpxVJU?autoplay=1&loop=1&playlist=y8w6zDpxVJU&mute=1"
+    frameborder="0" allow="autoplay" allowfullscreen></iframe>
+
+  <script>
+    // Pesan motivasi
+    const messages = [
+      "Molin, kamu keren banget! Jangan pernah ragu sama kemampuan kamu.",
+      "Skripsi itu cuma fase, kamu pasti bisa lewatin dengan gemilang!",
+      "Ingat, aku selalu ada buat kamu, apapun yang terjadi.",
+      "Jangan lupa senyum ya, biar skripsi juga ikutan happy!",
+      "Kamu tuh bintang di Universitas Nasional, terus bersinar ya!",
+      "6 tahun bareng kamu tuh kayak 6 detik yang penuh cinta.",
+      "Kalau capek, istirahat dulu, nanti aku yang jagain kamu.",
+      "Mimpi besar, kerja keras, dan aku di samping kamu selalu.",
+      "Kamu bukan cuma pacar, tapi partner hidup aku.",
+      "Sukses skripsi, terus kita rayain anniversary ke-6 dengan bahagia!"
+    ];
+
+    const btn = document.getElementById('loveBtn');
+    const msgBox = document.getElementById('messageBox');
+
+    btn.addEventListener('click', () => {
+      // Tampilkan pesan motivasi acak
+      const randomIndex = Math.floor(Math.random() * messages.length);
+      msgBox.textContent = messages[randomIndex];
+
+      // Buat boneka teddy muncul di posisi acak
+      const teddy = document.createElement('div');
+      teddy.classList.add('teddy');
+      teddy.textContent = '🧸';
+
+      // Posisi acak di layar (dalam viewport)
+      const x = Math.random() * (window.innerWidth - 50);
+      const y = Math.random() * (window.innerHeight - 50);
+      teddy.style.left = `${x}px`;
+      teddy.style.top = `${y}px`;
+
+      document.body.appendChild(teddy);
+
+      // Hapus boneka setelah animasi selesai (3 detik)
+      setTimeout(() => {
+        teddy.remove();
+      }, 3000);
+    });
+
+    // Musik unmute on first click
+    const iframe = document.getElementById('ytplayer');
+    window.addEventListener('click', () => {
+      iframe.src = "https://www.youtube.com/embed/y8w6zDpxVJU?autoplay=1&loop=1&playlist=y8w6zDpxVJU&mute=0";
+    }, { once: true });
+
+    // Fungsi buat bikin bunga jatuh
+    function createFlower() {
+      const flower = document.createElement('div');
+      flower.classList.add('flower');
+
+      // Pilih emoji bunga pink atau biru secara acak
+      const flowers = ['🌸', '💮', '🌺', '🌷', '🌼', '💐', '🌻'];
+      const colors = ['#ff69b4', '#ff1493', '#87cefa', '#6495ed', '#ffb6c1'];
+      flower.textContent = flowers[Math.floor(Math.random() * flowers.length)];
+
+      // Posisi horizontal acak
+      flower.style.left = Math.random() * window.innerWidth + 'px';
+
+      // Ukuran acak
+      const size = 15 + Math.random() * 20;
+      flower.style.fontSize = size + 'px';
+
+      // Durasi jatuh acak antara 7-15 detik
+      const duration = 7 + Math.random() * 8;
+      flower.style.animationDuration = duration + 's';
+
+      document.body.appendChild(flower);
+
+      // Hapus bunga setelah animasi selesai
+      setTimeout(() => {
+        flower.remove();
+      }, duration * 1000);
+    }
+
+    // Buat bunga jatuh terus menerus
+    setInterval(createFlower, 500);
+
+    // Buat beberapa bunga langsung saat load
+    for(let i=0; i<15; i++) {
+      setTimeout(createFlower, i * 300);
+    }
+  </script>
+</body>
+</html>
